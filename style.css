@@ -1,0 +1,21 @@
+
+tr:nth-child(odd) {
+    background-color: rgb(183, 179, 179);
+}
+
+tr:nth-child(1),
+tr td:nth-child(1) {
+    background-color: rgb(136, 168, 213);
+    font-weight: 900;
+}
+
+table {
+    border-collapse: collapse;
+    text-align: center;
+}
+
+td {
+    width: 100px;
+    height: 40px;
+}
+
